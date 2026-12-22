@@ -1,0 +1,7 @@
+data/raw_events.json
+data/static_raw/
+data/events.json
+out/
+.DS_Store
+__pycache__/
+data/meta.json
